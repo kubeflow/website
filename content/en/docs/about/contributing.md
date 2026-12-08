@@ -53,12 +53,12 @@ Here is how you get started.
 
 To find Kubeflow issues that make good entry points:
 
-- Start with issues labeled **good first issue**. For example, see the good first issues in the [kubeflow/website repository](https://github.com/kubeflow/website/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) for documentation updates
-- If you're looking for good first issues for code, check out some of the following repositories:
-  - [kubeflow/pipelines](https://github.com/kubeflow/pipelines/issues?q=is:open+is:issue+label:%22good+first+issue%22)
-  - [kubeflow/trainer](https://github.com/kubeflow/trainer/issues?q=is:open+is:issue+label:%22good+first+issue%22)
-  - [kubeflow/hub](https://github.com/kubeflow/hub/issues?q=is:issue+label:%22good+first+issue%22+is:open)
-  - [kubeflow/notebooks](https://github.com/kubeflow/notebooks/issues?q=is:issue+label:%22good+first+issue%22+is:open)
+- Start with issues labeled **good first issue** that are not already assigned. For documentation updates, see the [kubeflow/website issues](https://github.com/kubeflow/website/issues).
+- If you're looking for code contributions, check out the issues in some of the following repositories:
+  - [kubeflow/pipelines](https://github.com/kubeflow/pipelines/issues)
+  - [kubeflow/trainer](https://github.com/kubeflow/trainer/issues)
+  - [kubeflow/hub](https://github.com/kubeflow/hub/issues)
+  - [kubeflow/notebooks](https://github.com/kubeflow/notebooks/issues)
 - For issues that require deeper knowledge of one or more technical aspects, look at issues labeled **help wanted**.
 - Examine the issues in any of the [Kubeflow repositories](https://github.com/kubeflow).
 
@@ -92,6 +92,22 @@ To ensure smooth collaboration and avoid duplicate work, please follow these gui
   - You've coordinated with them
   - The issue has been reassigned to you
   - A maintainer has explicitly asked for additional contributions
+
+#### Requesting pull request reviews
+
+Maintainers have limited availability and a large queue of PRs to review.
+Reviewers are notified of new PRs through GitHub, and your PR will be reviewed as capacity allows.
+
+Please do not reach out to maintainers directly (DMs, email, Slack, or repeated `@`-mentions)
+to ask for a review. Keep all discussion on the PR, and be patient.
+
+To help your PR get reviewed sooner:
+
+- Make sure CI passes.
+- Explain the what and why in the PR description.
+- Respond promptly to review feedback.
+- Address the `@coderabbitai` comments (where enabled).
+- Attend [public calls](community.md#kubeflow-community-meetings) to increase the visibility and awareness of your PRs.
 
 Following these guidelines helps maintain a collaborative and efficient community, reduces wasted effort, and ensures everyone's contributions are valued.
 

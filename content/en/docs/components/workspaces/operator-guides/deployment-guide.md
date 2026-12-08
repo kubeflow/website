@@ -4,8 +4,6 @@ description: How to deploy Kubeflow Workspaces
 weight: 10
 ---
 
-{{< workspaces-beta-notice >}}
-
 This guide describes how to deploy Kubeflow Workspaces (Kubeflow Notebooks v2). Choose the
 installation method that matches your environment.
 
@@ -74,12 +72,6 @@ cat <<EOF > kustomization.yaml
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
-# --> DANGER: Workspaces (Notebooks v2) is still pre-GA <--
-#
-# !!! DO NOT DEPLOY THIS TO A PRODUCTION CLUSTER !!!
-#
-# See this for the current status:
-# https://www.kubeflow.org/docs/components/notebooks/notebooks-v2-pre-ga-banner
 resources:
 - "github.com/kubeflow/notebooks//workspaces/backend/manifests/kustomize/overlays/istio?ref=${KUBEFLOW_WORKSPACE_TAG:-{{% workspaces/kf-workspaces-version %}}}"
 - "github.com/kubeflow/notebooks//workspaces/controller/manifests/kustomize/overlays/istio?ref=${KUBEFLOW_WORKSPACE_TAG:-{{% workspaces/kf-workspaces-version %}}}"
@@ -136,7 +128,7 @@ kubectl get configmap dashboard-config --namespace kubeflow -o jsonpath='{.data.
 ### Step 4: Enable a StorageClass for Workspaces
 
 Workspaces provision their home and data volumes from a `StorageClass`. The backend only offers
-users the StorageClasses that are explicitly opted in with the `notebooks.kubeflow.org/can-use=true`
+users the StorageClasses that are explicitly opted in with the `workspaces.kubeflow.org/can-use=true`
 label, so you must enable at least one.
 
 The example below uses `standard`, the default StorageClass on a [kind](https://kind.sigs.k8s.io/)
@@ -146,24 +138,24 @@ storageclass`):
 ```bash
 # Allow Workspaces to use this StorageClass.
 kubectl label storageclass standard \
-  "notebooks.kubeflow.org/can-use=true" \
+  "workspaces.kubeflow.org/can-use=true" \
   --overwrite
 
 # Optional: give it a friendly name and description shown in the UI.
 kubectl annotate storageclass standard \
-  "notebooks.kubeflow.org/display-name=Standard (Local Path)" \
-  "notebooks.kubeflow.org/description=Local path provisioner for development. Data is stored on the node and not replicated." \
+  "workspaces.kubeflow.org/display-name=Standard (Local Path)" \
+  "workspaces.kubeflow.org/description=Local path provisioner for development. Data is stored on the node and not replicated." \
   --overwrite
 ```
 
 ### Step 5: Create WorkspaceKinds
 
-**Concepts**:
+A **`WorkspaceKind`** is an administrator-defined template that describes an available
+environment and the configuration options available to its users. Users create a **`Workspace`**
+from a `WorkspaceKind` through the Workspaces frontend.
 
-- A **`WorkspaceKind`** is an administrator-defined template that describes an available
-  environment: its base images, available resources and pod configuration.
-- Users create a **`Workspace`** from a `WorkspaceKind` via a guided setup in the Workspaces
-  Frontend.
+For more information about WorkspaceKinds, configuration options, Filter Rules, Option Redirects,
+and Activity Rules, see [Workspaces Concepts](/docs/components/workspaces/concepts/).
 
 Start from the upstream samples, which include ready-to-use `WorkspaceKind` definitions and adjust
 them for your usecase and cluster resources:

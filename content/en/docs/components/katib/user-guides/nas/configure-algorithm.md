@@ -4,6 +4,8 @@ description = "List of supported algorithms for neural architecture search"
 weight = 20
 +++
 
+{{< katib-deprecation-notice >}}
+
 This page describes neural architecture search (NAS) algorithms that Katib supports and how to configure
 them.
 
@@ -151,7 +153,7 @@ Katib supports the following algorithm settings for DARTS:
         <td>w_momentum</td>
         <td>float</td>
         <td>0.9</td>
-        <td>Momentum for training training model weights.</td>
+        <td>Momentum for training model weights.</td>
       </tr>
       <tr>
         <td>w_weight_decay</td>
