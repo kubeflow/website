@@ -232,7 +232,7 @@ def my_pipeline() -> List[Model]:
     return dsl.Collected(train_model_task.outputs['model'])
 ```
 
-### Sequential loops
+### **Sequential loops**
 
 There is no `dsl` loop where each iteration uses the output of the previous one, for example training a model one epoch at a time.
 
