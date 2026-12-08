@@ -1,10 +1,8 @@
 ---
-title: How to enable Ray for Workspaces
+title: Enable Ray for Workspaces
 description: Platform administrator guide for installing KubeRay, configuring least-privilege RBAC for WorkspaceKind, and provisioning shared Ray clusters for Kubeflow Workspaces.
 weight: 20
 ---
-
-{{< workspaces-beta-notice >}}
 
 This guide shows **platform administrators** and **cluster operators** how to configure [Kubeflow Workspaces](/docs/components/workspaces/overview/) to run distributed Ray workloads using [KubeRay](https://docs.ray.io/en/latest/cluster/kubernetes/index.html).
 
@@ -32,6 +30,7 @@ Read-only Kubernetes RBAC on `RayCluster` (`get`, `list`, `watch`) does **not** 
 {{% /alert %}}
 
 ```mermaid
+%%{init: {'theme':'forest', 'themeVariables': {'lineColor': '#78909c'}}}%%
 flowchart TD
     subgraph NS["Kubernetes Profile Namespace"]
         subgraph WS["Kubeflow Workspace Pod"]
@@ -51,9 +50,9 @@ flowchart TD
         Operator -->|"Spawns & Manages"| Ephemeral
     end
 
-    style NS fill:none,stroke:#888888,stroke-width:2px,stroke-dasharray: 5 5
-    style WS fill:none,stroke:#0288d1,stroke-width:2px
-    style Infra fill:none,stroke:#7e57c2,stroke-width:2px
+    style NS fill:#f5f7f9,color:#212529,stroke:#888888,stroke-width:2px,stroke-dasharray: 5 5
+    style WS fill:#e3f2fd,color:#0d47a1,stroke:#0288d1,stroke-width:2px
+    style Infra fill:#ede7f6,color:#4527a0,stroke:#7e57c2,stroke-width:2px
 ```
 
 ### Why Least-Privilege RBAC Matters

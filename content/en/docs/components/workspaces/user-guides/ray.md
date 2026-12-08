@@ -1,12 +1,10 @@
 ---
-title: How to use Ray with Kubeflow Workspaces
+title: Use Ray with Kubeflow Workspaces
 description: Step-by-step user guide for ML researchers and data scientists to run interactive Ray code and submit on-demand distributed RayJob workloads from Kubeflow Workspaces.
 weight: 10
 aliases:
   - /docs/components/workspaces/integration-guide/kuberay/
 ---
-
-{{< workspaces-beta-notice >}}
 
 This guide shows **machine learning researchers**, **data scientists**, and **developers** how to scale out Python workloads from a [Kubeflow Workspace](/docs/components/workspaces/overview/) (such as a JupyterLab notebook) to distributed compute clusters using [Ray](https://docs.ray.io/) and [KubeRay](https://ray-project.github.io/kuberay/).
 
@@ -28,6 +26,7 @@ Depending on your task, you can interact with Ray using two distinct workflows:
 | **[Workflow 2: On-Demand Jobs](#workflow-2-on-demand-jobs-with-rayjob)** | Batch training, large pipelines, parameter sweeps needing dedicated compute | Ephemeral cluster provisioned automatically via a `RayJob` custom resource | **Automatic**: KubeRay deletes the cluster when the job finishes |
 
 ```mermaid
+%%{init: {'theme':'forest', 'themeVariables': {'lineColor': '#78909c'}}}%%
 flowchart TD
     subgraph WS["Kubeflow Workspace (e.g., JupyterLab)"]
         User["Python Notebook"]
@@ -46,8 +45,8 @@ flowchart TD
         Op --> Dedicated
     end
 
-    style WS fill:none,stroke:#0288d1,stroke-width:2px
-    style NS fill:none,stroke:#888888,stroke-width:2px,stroke-dasharray: 5 5
+    style WS fill:#e3f2fd,color:#0d47a1,stroke:#0288d1,stroke-width:2px
+    style NS fill:#f5f7f9,color:#212529,stroke:#888888,stroke-width:2px,stroke-dasharray: 5 5
 ```
 
 ---

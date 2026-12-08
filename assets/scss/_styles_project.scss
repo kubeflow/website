@@ -20,53 +20,8 @@
 // --------------------------------------------------
 // mermaid (diagrams)
 // --------------------------------------------------
-.td-content pre.mermaid,
-.td-content .mermaid {
+.td-content pre.mermaid {
   background-color: $code-block-bg;
-
-  // Fix Mermaid subgraph title and cluster label contrast in both light and dark themes
-  .cluster rect {
-    fill: none !important;
-  }
-
-  .cluster text,
-  .cluster span,
-  .cluster-label {
-    fill: $body-color !important;
-    color: $body-color !important;
-  }
-
-  // Ensure edge paths, arrows, and marker arrowheads are clearly visible in both light and dark themes
-  .edgePath path,
-  .edgePaths path,
-  .flowchart-link {
-    stroke: $body-color !important;
-  }
-
-  .arrowheadPath,
-  .arrowMarkerPath,
-  marker path,
-  marker polygon,
-  marker circle {
-    fill: $body-color !important;
-    stroke: $body-color !important;
-  }
-
-  // Ensure edge labels adapt to theme
-  .edgeLabel {
-    color: $body-color !important;
-    fill: $body-color !important;
-    background-color: transparent !important;
-
-    span, p, div {
-      color: $body-color !important;
-      background: linear-gradient($code-block-bg, $code-block-bg) $body-bg !important;
-    }
-
-    text {
-      fill: $body-color !important;
-    }
-  }
 }
 
 // --------------------------------------------------
