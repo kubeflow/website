@@ -14,6 +14,7 @@ For example, if you host Kubeflow at `https://kubeflow.example.com`, the API wil
 
 {{% alert title="Tip" color="info" %}}
 We recommend using the [Model Registry Python Client](python-client.md) as it provides a more user-friendly interface.
+The Kubeflow SDK also includes `kubeflow.hub.ModelRegistryClient`. See the [Python Client](python-client.md) page for how the two clients differ.
 {{% /alert %}}
 
 ### Authentication
