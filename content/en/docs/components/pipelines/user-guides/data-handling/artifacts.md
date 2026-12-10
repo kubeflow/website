@@ -318,22 +318,22 @@ On the [KFP open source][oss-be] UI, `ClassificationMetrics`, `SlicedClassificat
 
 
 [ml-metadata]: https://github.com/google/ml-metadata
-[compiler]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/compiler.html#kfp.compiler.Compiler
-[dsl-artifact]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Artifact
-[dsl-dataset]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Dataset
-[dsl-model]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Model
-[dsl-metrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Metrics
-[dsl-classificationmetrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.ClassificationMetrics
-[dsl-slicedclassificationmetrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.SlicedClassificationMetrics
-[dsl-html]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.HTML
-[dsl-markdown]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Markdown
+[compiler]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/compiler.html#kfp.compiler.Compiler
+[dsl-artifact]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Artifact
+[dsl-dataset]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Dataset
+[dsl-model]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Model
+[dsl-metrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Metrics
+[dsl-classificationmetrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.ClassificationMetrics
+[dsl-slicedclassificationmetrics]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.SlicedClassificationMetrics
+[dsl-html]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.HTML
+[dsl-markdown]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Markdown
 [type-checking]: /docs/components/pipelines/user-guides/core-functions/compile-a-pipeline#type-checking
 [oss-be]: /docs/components/pipelines/operator-guides/installation/
 [pipelines]: /docs/components/pipelines/user-guides/components/compose-components-into-pipelines/
 [container-components]: /docs/components/pipelines/user-guides/components/container-components
 [python-components]: /docs/components/pipelines/user-guides/components/lightweight-python-components
-[dsl-parallelfor]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.ParallelFor
-[dsl-collected]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Collected
+[dsl-parallelfor]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.ParallelFor
+[dsl-collected]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Collected
 [parallel-looping]: /docs/components/pipelines/user-guides/core-functions/control-flow/#dslparallelfor
 [kubernetes-workspace]: /docs/components/pipelines/user-guides/data-handling/artifacts/#kubernetes-specific-workspace-settings
 [traditional-artifact-syntax]: /docs/components/pipelines/user-guides/data-handling/artifacts/#traditional-artifact-syntax

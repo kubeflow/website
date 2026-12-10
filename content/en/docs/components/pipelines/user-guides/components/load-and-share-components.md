@@ -54,5 +54,5 @@ Some libraries, such as [Google Cloud Pipeline Components][gcpc] package and pro
 [pipeline-as-component]: /docs/components/pipelines/user-guides/components/compose-components-into-pipelines#pipelines-as-components
 [gcpc]: https://cloud.google.com/vertex-ai/docs/pipelines/components-introduction
 [gcpc-pypi]: https://pypi.org/project/google-cloud-pipeline-components/
-[components-module]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/components.html
-[components-load-component-from-text]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/components.html#kfp.components.load_component_from_text
+[components-module]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/components.html
+[components-load-component-from-text]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/components.html#kfp.components.load_component_from_text
