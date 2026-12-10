@@ -211,7 +211,7 @@ def train(num_nodes: int, workspace_path: str, output_model: dsl.Output[dsl.Mode
 
 [hello-world-pipeline]: /docs/components/pipelines/getting-started
 [containerized-python-components]: /docs/components/pipelines/user-guides/components/containerized-python-components
-[dsl-component]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html#kfp.dsl.component
+[dsl-component]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html#kfp.dsl.component
 [data-types]: /docs/components/pipelines/user-guides/data-handling/data-types
 [parameters]: /docs/components/pipelines/user-guides/data-handling/parameters
 [artifacts]: /docs/components/pipelines/user-guides/data-handling/artifacts

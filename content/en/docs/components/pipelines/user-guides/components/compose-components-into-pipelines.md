@@ -200,16 +200,16 @@ def pythagorean(a: float = 1.2, b: float = 1.2) -> float:
 ```
 
 <!-- TODO: make this reference more precise throughout -->
-[dsl-reference-docs]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html
-[dsl-pipeline]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html#kfp.dsl.pipeline
+[dsl-reference-docs]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html
+[dsl-pipeline]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html#kfp.dsl.pipeline
 [control-flow]: /docs/components/pipelines/user-guides/core-functions/control-flow
 [components]: /docs/components/pipelines/user-guides/components
-[pipelinetask]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html#kfp.dsl.PipelineTask
+[pipelinetask]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html#kfp.dsl.PipelineTask
 [vertex-pipelines]: https://cloud.google.com/vertex-ai/docs/pipelines/introduction
 [oss-be]: /docs/components/pipelines/operator-guides/installation/
 [data-types]: /docs/components/pipelines/user-guides/data-handling/data-types
 [output-artifacts]: /docs/components/pipelines/user-guides/data-handling/artifacts
 [container-component-outputs]: /docs/components/pipelines/user-guides/components/container-components#create-component-outputs
 [parameters-namedtuple]: /docs/components/pipelines/user-guides/data-handling/parameters#multiple-output-parameters
-[dsl-pipeline-job-name-placeholder]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html#kfp.dsl.PIPELINE_JOB_NAME_PLACEHOLDER
+[dsl-pipeline-job-name-placeholder]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html#kfp.dsl.PIPELINE_JOB_NAME_PLACEHOLDER
 [component-docstring-format]: /docs/components/pipelines/user-guides/components/additional-functionality#component-docstring-format

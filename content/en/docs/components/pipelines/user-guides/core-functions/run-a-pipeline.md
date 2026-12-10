@@ -143,8 +143,8 @@ For more information about the `kfp` CLI, please see:
 
 [compile-a-pipeline]: /docs/components/pipelines/user-guides/core-functions/compile-a-pipeline/
 [use-the-cli]: /docs/components/pipelines/user-guides/core-functions/cli/
-[kfp-cli]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/cli.html
-[kfp-cli-run-create]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/cli.html#kfp-run-create
-[kfp-client]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/client.html#kfp.client.Client
-[kfp-client-create_run_from_pipeline_func]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/client.html#kfp.client.Client.create_run_from_pipeline_func
-[kfp-client-create_run_from_pipeline_package]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/client.html#kfp.client.Client.create_run_from_pipeline_package
+[kfp-cli]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/cli.html
+[kfp-cli-run-create]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/cli.html#kfp-run-create
+[kfp-client]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/client.html#kfp.client.Client
+[kfp-client-create_run_from_pipeline_func]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/client.html#kfp.client.Client.create_run_from_pipeline_func
+[kfp-client-create_run_from_pipeline_package]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/client.html#kfp.client.Client.create_run_from_pipeline_package
