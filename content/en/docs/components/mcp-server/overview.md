@@ -8,7 +8,7 @@ weight = 10
 
 The [Kubeflow MCP Server](https://github.com/kubeflow/mcp-server) exposes Kubeflow Trainer
 operations as [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) tools, built on
-top of the Kubeflow SDK's `TrainerClient`. It lets AI agents (Claude, Cursor, Claude Code, or
+top of the Kubeflow SDK's `TrainerClient`. It lets AI agents (Claude, Cursor, Claude Code, Nodecode, or
 any custom agent) plan, submit, monitor, and manage training jobs conversationally — without
 users needing to learn Kubernetes or the Kubeflow SDK directly.
 
@@ -55,6 +55,18 @@ For Claude Code, register it directly:
 
 ```bash
 claude mcp add kubeflow -- kubeflow-mcp serve
+```
+
+For Nodecode, add the server to `~/.nodecode/config.jsonc`:
+
+```json
+{
+  "mcp": {
+    "servers": {
+      "kubeflow": { "command": "kubeflow-mcp", "args": ["serve"] }
+    }
+  }
+}
 ```
 
 For the HTTP transport (e.g. Docker image):
