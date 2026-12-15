@@ -80,7 +80,7 @@ The following list shows available Kubeflow community meetings with the correspo
 | Kubeflow Pipelines call              | [Register][5]  | [Google Doc](https://bit.ly/kfp-meeting-notes)             | [YouTube playlist](https://www.youtube.com/playlist?list=PLmzRWLV1CK_zxNI1k5aF1cJreIymqAFBo) |
 | Kubeflow Spark Operator call         | [Register][6]  | [Google Doc](https://bit.ly/3VGzP4n)                       | [YouTube playlist](https://www.youtube.com/playlist?list=PLmzRWLV1CK_xXuM6gALgBG8vDZHFCNxce) |
 | Kubeflow Community Distribution call | [Register][7]  | [Google Doc](https://bit.ly/kf-release-team-notes)         | [YouTube playlist](https://www.youtube.com/playlist?list=PLmzRWLV1CK_wdWP58XoaJ0kczgHTdsOph) |
-| Kubeflow Agents Working Group call   | [Register][8]  | [Google Doc](https://bit.ly/kubeflow-wg-agents-meet-notes) | [YouTube playlist](https://www.youtube.com/playlist?list=PLHY0NQ-td1_E)                      |
+| Kubeflow Agents Working Group call   | [Register][8]  | [Google Doc](https://bit.ly/kubeflow-wg-agents-meet-notes) | [YouTube playlist](https://www.youtube.com/playlist?list=PLVM2CFsGnd64)                      |
 | Kubeflow Outreach Program call       | [Register][9]  | [Google Doc][notes-outreach-program]                       | [YouTube playlist](https://www.youtube.com/playlist?list=PLfpJkLRvh6V8)                      |
 | Kubeflow Steering Comittee call      | [Register][10] | [Google Doc](https://bit.ly/kf-steering-committee-notes)   | [YouTube playlist](https://www.youtube.com/playlist?list=PLVuuG8XLbwJ8)                      |
 
