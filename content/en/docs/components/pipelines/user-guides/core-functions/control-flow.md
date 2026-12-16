@@ -449,15 +449,15 @@ Specifying default values ensures that the caller task always succeeds, regardle
 
 [data-passing]: /docs/components/pipelines/user-guides/components/compose-components-into-pipelines#data-passing-and-task-dependencies
 [pipeline-basics]: /docs/components/pipelines/user-guides/components/compose-components-into-pipelines
-[dsl-condition]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Condition
-[dsl-exithandler]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.ExitHandler
-[dsl-parallelfor]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.ParallelFor
-[dsl-pipelinetaskfinalstatus]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.PipelineTaskFinalStatus
-[ignore-upstream-failure]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.PipelineTask.ignore_upstream_failure
-[dsl-pipelinetask]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.PipelineTask
-[dsl-pipelinetask-after]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.PipelineTask.after
-[dsl-if]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.If
-[dsl-elif]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Elif
-[dsl-else]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Else
-[dsl-oneof]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.OneOf
-[dsl-collected]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.Collected
+[dsl-condition]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Condition
+[dsl-exithandler]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.ExitHandler
+[dsl-parallelfor]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.ParallelFor
+[dsl-pipelinetaskfinalstatus]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.PipelineTaskFinalStatus
+[ignore-upstream-failure]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.PipelineTask.ignore_upstream_failure
+[dsl-pipelinetask]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.PipelineTask
+[dsl-pipelinetask-after]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.PipelineTask.after
+[dsl-if]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.If
+[dsl-elif]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Elif
+[dsl-else]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Else
+[dsl-oneof]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.OneOf
+[dsl-collected]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.Collected

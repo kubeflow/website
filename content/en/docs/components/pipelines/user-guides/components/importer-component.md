@@ -114,7 +114,7 @@ def pipeline_with_importer_workspace():
 ```
 
 [pipeline-basics]: /docs/components/pipelines/user-guides/components/compose-components-into-pipelines
-[dsl-importer]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/dsl.html#kfp.dsl.importer
+[dsl-importer]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/dsl.html#kfp.dsl.importer
 [artifacts]: /docs/components/pipelines/user-guides/data-handling/artifacts
 [ml-metadata]: https://github.com/google/ml-metadata
 [model-car]: https://kserve.github.io/website/latest/modelserving/storage/oci/
