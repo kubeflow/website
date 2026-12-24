@@ -161,7 +161,7 @@ Rigorous evaluation guards against drift and degradation:
   - Statistical benchmarks for synthetic data
   - Text metrics (BLEU, ROUGE) for generation quality
 
-- [Early-Stopping & Tuning](docs/components/katib/user-guides/early-stopping/)
+- [Early-Stopping & Tuning](/docs/components/katib/user-guides/early-stopping/)
   - Leverage Katib’s metric collector to enforce early-stop rules
   - Close the loop: evaluation → tuning → retrain
 
