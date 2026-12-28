@@ -54,9 +54,9 @@ You can configure a pipeline root through the `kfp.dsl.pipeline` annotation when
 
 ####  Via Submitting a Pipeline through SDK
 You can configure pipeline root via `pipeline_root` argument when you submit a Pipeline using one of the following:
-* [create_run_from_pipeline_func](https://kubeflow-pipelines.readthedocs.io/en/stable/source/client.html#kfp.Client.create_run_from_pipeline_func)
-* [create_run_from_pipeline_package](https://kubeflow-pipelines.readthedocs.io/en/stable/source/client.html#kfp.Client.create_run_from_pipeline_package) 
-* [run_pipeline](https://kubeflow-pipelines.readthedocs.io/en/stable/source/client.html#kfp.Client.run_pipeline).
+* [create_run_from_pipeline_func](https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/client.html#kfp.client.Client.create_run_from_pipeline_func)
+* [create_run_from_pipeline_package](https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/client.html#kfp.client.Client.create_run_from_pipeline_package) 
+* [run_pipeline](https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/client.html#kfp.client.Client.run_pipeline).
 
 ####  Via Submitting a Pipeline Run through UI
 You can configure a pipeline root via the `pipeline_root` run parameters when you submit a pipeline run in the UI

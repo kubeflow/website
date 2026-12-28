@@ -12,7 +12,7 @@ In most deployments of the [Kubeflow Community Distribution](/docs/started/insta
 For example, if you host Kubeflow at `https://kubeflow.example.com`, the API will be available at `https://kubeflow.example.com/pipeline/`.
 
 {{% alert title="Tip" color="info" %}}
-We recommend using the [Kubeflow Pipelines Python SDK](docs/components/pipelines/reference/sdk/) as it provides a more user-friendly interface.
+We recommend using the [Kubeflow Pipelines Python SDK](/docs/components/pipelines/reference/sdk/) as it provides a more user-friendly interface.
 See the [Connect SDK to the API](/docs/components/pipelines/user-guides/core-functions/connect-api/) guide for more information.
 {{% /alert %}}
 
