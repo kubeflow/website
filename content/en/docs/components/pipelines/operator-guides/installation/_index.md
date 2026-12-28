@@ -16,13 +16,20 @@ You should be familiar with [Kubernetes](https://kubernetes.io/docs/home/),
 
 ## Deploying Kubeflow Pipelines
 
-### 1. Deploy the Kubeflow Pipelines development flavor standalone and non-production for first experiments:
+### 1. Deploy standalone Kubeflow Pipelines for evaluation
+
+Use the `env/platform-agnostic` overlay to install the container images that match the KFP release.
+The `env/dev` overlay uses development images tagged `master` even when you specify a release tag.
+
+> **ARM64 support in KFP 2.18.x:** Use a cluster with AMD64 worker nodes for this installation.
+> The ML Metadata (MLMD) server and KFP metadata writer images are only available for `linux/amd64`.
+> On Apple Silicon, use an AMD64 virtual machine to run your local cluster.
 
 ```bash
 export PIPELINE_VERSION={{% pipelines/latest-version %}}
 kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/cluster-scoped-resources?ref=$PIPELINE_VERSION"
 kubectl wait --for condition=established --timeout=60s crd/applications.app.k8s.io
-kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/env/dev?ref=$PIPELINE_VERSION"
+kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/env/platform-agnostic?ref=$PIPELINE_VERSION"
 ```
 
 ### 2. Deploy Kubeflow Pipelines as part of the community distribution for production ready environments:
