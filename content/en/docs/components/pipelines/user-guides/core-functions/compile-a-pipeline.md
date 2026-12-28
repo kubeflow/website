@@ -181,4 +181,4 @@ spec:
 [compiled-output-example]: https://github.com/kubeflow/pipelines/blob/984d8a039d2ff105ca6b21ab26be057b9552b51d/sdk/python/test_data/pipelines/two_step_pipeline.yaml
 [components-example]: https://github.com/kubeflow/pipelines/blob/984d8a039d2ff105ca6b21ab26be057b9552b51d/sdk/python/test_data/pipelines/two_step_pipeline.yaml#L1-L21
 [data-types]: /docs/components/pipelines/user-guides/data-handling/data-types
-[compiler-compile]: https://kubeflow-pipelines.readthedocs.io/en/latest/source/compiler.html#kfp.compiler.Compiler.compile
+[compiler-compile]: https://kubeflow-pipelines.readthedocs.io/en/latest/sdk/source/compiler.html#kfp.compiler.Compiler.compile

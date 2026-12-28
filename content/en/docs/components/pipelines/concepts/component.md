@@ -172,7 +172,7 @@ Note that creating and maintaining custom containers can carry a significant mai
 [pipeline]: /docs/components/pipelines/concepts/pipeline
 [KFP SDK]: https://kubeflow-pipelines.readthedocs.io
 [artifacts]: /docs/components/pipelines/concepts/output-artifact
-[python-sdk-component]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/dsl.html#kfp.dsl.component
+[python-sdk-component]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/dsl.html#kfp.dsl.component
 [yaml-component]: /docs/components/pipelines/reference/component-spec
 [docker-cli]: https://github.com/docker/cli
 [podman-cli]: https://github.com/containers/podman

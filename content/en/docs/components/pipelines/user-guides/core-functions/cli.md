@@ -154,9 +154,9 @@ For example:
 kfp component build src/ --component-filepattern my_component --push-image
 ```
 
-For more information about the arguments and flags supported by the `kfp component build` command, see [build](https://kubeflow-pipelines.readthedocs.io/en/stable/source/cli.html#kfp-component-build) in the [KFP SDK API reference][kfp-sdk-api-ref]. For more information about creating containerized Python components, see [Authoring Python Containerized Components][containerized-python-components].
+For more information about the arguments and flags supported by the `kfp component build` command, see [build](https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/cli.html#kfp-component-build) in the [KFP SDK API reference][kfp-sdk-api-ref]. For more information about creating containerized Python components, see [Authoring Python Containerized Components][containerized-python-components].
 
-[cli-reference-docs]: https://kubeflow-pipelines.readthedocs.io/en/stable/source/cli.html
+[cli-reference-docs]: https://kubeflow-pipelines.readthedocs.io/en/stable/sdk/source/cli.html
 [kfp-sdk-api-ref]: https://kubeflow-pipelines.readthedocs.io/en/stable/index.html
 [lightweight-python-component]: /docs/components/pipelines/user-guides/components/lightweight-python-components/
 [containerized-python-components]: /docs/components/pipelines/user-guides/components/containerized-python-components
