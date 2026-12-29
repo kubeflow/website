@@ -50,7 +50,7 @@ The [single-platform export](https://docs.docker.com/reference/cli/docker/image/
 
 ```bash
 CLUSTER_NAME=kind
-PIPELINE_VERSION=2.18.3
+PIPELINE_VERSION={{% pipelines/latest-version %}}
 MLMD_IMAGE=gcr.io/tfx-oss-public/ml_metadata_store_server:1.14.0
 WRITER_IMAGE=ghcr.io/kubeflow/kfp-metadata-writer:$PIPELINE_VERSION
 
