@@ -68,6 +68,8 @@ To ensure smooth collaboration and avoid duplicate work, please follow these gui
 
 #### Before starting work on an issue
 
+- **Discuss on an issue first**: Before starting work, search open issues and PRs so you do not duplicate effort already in flight. If no issue exists, open one to discuss the proposed change. If you want to share prototype code during discussion, link to a branch or diff on your fork instead of opening a PR, to avoid unnecessary CI and review costs.
+- **Wait for the `ready-for-pr` label**: Before opening a PR, ensure the associated issue has the `ready-for-pr` label applied by a Kubeflow organization member or maintainer (by commenting `/ready-for-pr` on the issue). Applying this label indicates consensus on direction and that maintainers are ready to review a PR. Please let maintainers triage issues as bandwidth allows instead of pinging individual maintainers.
 - **Check if the issue is already assigned**: If an issue already has someone assigned to it, that person is actively working on it. Do not assign yourself to that issue or create a PR for it without coordination.
 - **Self-assign before starting work**: When you decide to work on an issue, assign yourself to it first by commenting `/assign` or manually assigning yourself. This signals to others that you're working on it and prevents duplicate efforts.
   - If multiple people have commented expressing interest but no one has self-assigned yet, the first person to actually self-assign gets the issue
@@ -81,7 +83,10 @@ To ensure smooth collaboration and avoid duplicate work, please follow these gui
 
 #### When creating a pull request
 
-- **Link your PR to the issue**: Always reference the issue number in your PR description (e.g., "Fixes #123" or "Closes #456"). This helps track progress and prevents duplicate PRs.
+- **Ensure the issue has the `ready-for-pr` label**: In repositories where the PR admission gate is enabled, pull requests (both *Draft* and *Ready for review*) from contributors outside the Kubeflow organization must close an issue in that repository that a maintainer has labeled `ready-for-pr`. PRs without a linked `ready-for-pr` issue will be automatically closed without review.
+  - If your PR was closed by the admission bot, open or find an issue describing the change, ask a maintainer to comment `/ready-for-pr` on it, add `Fixes #<issue-number>` on its own line in your PR description, and reopen the PR.
+- **Link your PR to the issue**: Always reference the issue number on its own line in your PR description (e.g., `Fixes #123` or `Closes #456` when the PR fully resolves the issue, or `Part of #123` / `Related: #123` when an agreed issue takes multiple PRs). This tracks progress, satisfies the admission check, and prevents duplicate PRs.
+- **Keep PRs small and focused**: Small PRs focused on a single issue are easier to review, test, and keep up to date. For typo or documentation cleanups, review the whole file and group related fixes into a single issue and PR rather than opening multiple small PRs.
 - **Check for existing PRs**: Before creating a PR, check if there's already an open PR addressing the same issue. If there is:
   - Review the existing PR first
   - If you have improvements or a different approach, consider commenting on the existing PR or coordinating with its author
