@@ -47,7 +47,7 @@ If you want to specify the `pipeline root` to S3, please choose one of the follo
 #### Via ConfigMaps
 The default Pipeline root at the Kubeflow pipeline deployment level can be changed by configuring the KFP Launcher configmap.
 
-Instructions can be found [here](/docs/components/pipelines/operator-guides/configure-object-store.md#kfp-launcher-object-store-configuration).
+Instructions can be found [here](/docs/components/pipelines/operator-guides/configure-object-store/#kfp-launcher-object-store-configuration).
 
 ####  Via Building Pipelines
 You can configure a pipeline root through the `kfp.dsl.pipeline` annotation when [building pipelines](/docs/components/pipelines/legacy-v1/sdk/build-pipeline/#build-your-pipeline).
