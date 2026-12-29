@@ -45,7 +45,7 @@ docker run --rm --platform linux/amd64 alpine:3.23 uname -m
 
 Docker and kind nodes have separate image stores. After creating your cluster, pull the AMD64
 images and [load them into kind](https://kind.sigs.k8s.io/docs/user/quick-start/#loading-an-image-into-your-cluster).
-Set `CLUSTER_NAME` to your kind cluster name and use the same KFP 2.18.x version as in the installation commands.
+Set `CLUSTER_NAME` to your kind cluster name and use the same KFP {{% pipelines/latest-version %}} version as in the installation commands.
 The [single-platform export](https://docs.docker.com/reference/cli/docker/image/save/) requires Docker API 1.48 or later.
 
 ```bash
