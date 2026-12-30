@@ -61,11 +61,11 @@ ignoreFiles = []
 ###############################################################################
 [menu]
   [[menu.main]]
-    name = "Join us at KubeCon NA"
+    name = "GSoC 2027"
     weight = -999
-    pre = "<i class='fas fa-calendar-days pr-2'></i>"
-    post = "<br><span class='badge badge-warning'>November 9-12, Salt Lake City, Utah</span>"
-    url = "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/"
+    pre = "<i class='fas pr-2'><img src='/docs/images/logos/gsoc.svg' style='height: 1.22em;'></i>"
+    post = "<br><span class='badge badge-warning'>Proposals due Jan 18</span>"
+    url = "/events/gsoc-2027/"
 #  [[menu.main]]
 #      name = "" 
 #      weight = -999
