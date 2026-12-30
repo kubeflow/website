@@ -16,14 +16,54 @@ You should be familiar with [Kubernetes](https://kubernetes.io/docs/home/),
 
 ## Deploying Kubeflow Pipelines
 
-### 1. Deploy the Kubeflow Pipelines development flavor standalone and non-production for first experiments:
+### 1. Deploy standalone Kubeflow Pipelines for evaluation
+
+Use the `env/platform-agnostic` overlay to install the container images that match the KFP release.
+The `env/dev` overlay uses development images tagged `master` even when you specify a release tag.
+
+> **ARM64 support in KFP 2.18.x:** The ML Metadata (MLMD) server and KFP metadata writer
+> images are only available for `linux/amd64`. Use AMD64 worker nodes or, for local testing
+> on Apple Silicon, [prepare your kind cluster for AMD64 emulation](#apple-silicon) before running these commands.
 
 ```bash
 export PIPELINE_VERSION={{% pipelines/latest-version %}}
 kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/cluster-scoped-resources?ref=$PIPELINE_VERSION"
 kubectl wait --for condition=established --timeout=60s crd/applications.app.k8s.io
-kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/env/dev?ref=$PIPELINE_VERSION"
+kubectl apply -k "github.com/kubeflow/pipelines/manifests/kustomize/env/platform-agnostic?ref=$PIPELINE_VERSION"
 ```
+
+#### Apple Silicon with Docker Desktop and kind {#apple-silicon}
+
+For KFP 2.18.x, you can try running just the two AMD64 images under emulation on an ARM64 kind cluster.
+In [Docker Desktop settings](https://docs.docker.com/desktop/settings-and-maintenance/settings/),
+select **Apple Virtualization framework** and enable **Use Rosetta for x86_64/amd64 emulation on Apple Silicon**.
+Apply the changes and check that this command prints `x86_64`:
+
+```bash
+docker run --rm --platform linux/amd64 alpine:3.23 uname -m
+```
+
+Docker and kind nodes have separate image stores. After creating your cluster, pull the AMD64
+images and [load them into kind](https://kind.sigs.k8s.io/docs/user/quick-start/#loading-an-image-into-your-cluster).
+Set `CLUSTER_NAME` to your kind cluster name and use the same KFP {{% pipelines/latest-version %}} version as in the installation commands.
+The [single-platform export](https://docs.docker.com/reference/cli/docker/image/save/) requires Docker API 1.48 or later.
+
+```bash
+CLUSTER_NAME=kind
+PIPELINE_VERSION={{% pipelines/latest-version %}}
+MLMD_IMAGE=gcr.io/tfx-oss-public/ml_metadata_store_server:1.14.0
+WRITER_IMAGE=ghcr.io/kubeflow/kfp-metadata-writer:$PIPELINE_VERSION
+
+docker pull --platform linux/amd64 "$MLMD_IMAGE"
+docker pull --platform linux/amd64 "$WRITER_IMAGE"
+ARCHIVE=$(mktemp)
+docker image save --platform linux/amd64 -o "$ARCHIVE" "$MLMD_IMAGE" "$WRITER_IMAGE"
+kind load image-archive "$ARCHIVE" --name "$CLUSTER_NAME"
+rm "$ARCHIVE"
+```
+
+Run the standalone installation commands above. If the pods fail with `exec format error`
+even though the Docker check passed, use a cluster with AMD64 nodes.
 
 ### 2. Deploy Kubeflow Pipelines as part of the community distribution for production ready environments:
 
