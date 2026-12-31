@@ -66,8 +66,7 @@ NotebookTemplateSpec
 </em>
 </td>
 <td>
-<p>INSERT ADDITIONAL SPEC FIELDS - desired state of cluster
-Important: Run &ldquo;make&rdquo; to regenerate code after modifying this file</p>
+<p>Template describes the notebooks that will be created.</p>
 </td>
 </tr>
 </table>
@@ -181,8 +180,7 @@ NotebookTemplateSpec
 </em>
 </td>
 <td>
-<p>INSERT ADDITIONAL SPEC FIELDS - desired state of cluster
-Important: Run &ldquo;make&rdquo; to regenerate code after modifying this file</p>
+<p>Template describes the notebooks that will be created.</p>
 </td>
 </tr>
 </tbody>
@@ -304,8 +302,7 @@ to its restartPolicy. The name for an init container or normal container must be
 unique among all containers.
 Init containers may not have Lifecycle actions, Readiness probes, Liveness probes, or Startup probes.
 The resourceRequirements of an init container are taken into account during scheduling
-by finding the highest request/limit for each resource type, and then using the max of
-of that value or the sum of the normal containers. Limits are applied to init containers
+by finding the highest request/limit for each resource type, and then using the max of that value or the sum of the normal containers. Limits are applied to init containers
 in a similar fashion.
 Init containers cannot currently be added or removed.
 Cannot be updated.
