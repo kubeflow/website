@@ -276,7 +276,7 @@ def train(model: dsl.Model, trained_model: dsl.Output[dsl.Model]):
     name="my-pipeline",
     pipeline_config=dsl.PipelineConfig(
         workspace=dsl.WorkspaceConfig(
-            size="250GB",
+            size="250Gi",
             kubernetes=dsl.KubernetesWorkspaceConfig(
                 pvcSpecPatch={
                     "storageClassName": "super-fast-storage",
@@ -284,7 +284,8 @@ def train(model: dsl.Model, trained_model: dsl.Output[dsl.Model]):
                 }
             ),
         ),
-    )
+    ),
+)
 def pipeline(repo: str, model_uri: str):
     clone_repo_task = clone_repo(
         workspacePath=dsl.WORKSPACE_PATH_PLACEHOLDER, repo=repo,
