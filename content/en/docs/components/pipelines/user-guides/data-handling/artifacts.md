@@ -283,7 +283,7 @@ def train(model: dsl.Model, trained_model: dsl.Output[dsl.Model]):
                     "accessModes": ["ReadWriteMany"],
                 }
             ),
-        ),    
+        ),
     ),
 )
 def pipeline(repo: str, model_uri: str):
